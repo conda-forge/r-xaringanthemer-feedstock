@@ -3,7 +3,7 @@
 
 package:
   name: r-xaringanthemer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 430b5b929ddbdbadfe82705c6fd718f5da20b0f96aa0792416446e74438d3b5e
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
